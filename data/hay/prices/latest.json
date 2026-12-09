@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-08T19:45:38.220083+00:00",
-  "date": "2026-12-08",
+  "fetchedAt": "2026-12-09T22:26:26.228405+00:00",
+  "date": "2026-12-09",
   "usda_benchmarks": {
     "Alfalfa": {
       "Supreme": {
@@ -348,76 +348,85 @@
   "proxy_tickers": {
     "LE=F": {
       "description": "Live Cattle (CME) \u2014 primary hay demand driver",
-      "price": 219.775,
-      "dayChg": 0.27,
-      "weekChg": -2.19,
+      "price": 219.85,
+      "dayChg": 1.16,
+      "weekChg": -0.09,
       "high52w": 258.475,
       "low52w": 210.175,
-      "pctOf52wH": 85.0,
-      "lastDate": "2026-12-08"
+      "pctOf52wH": 85.1,
+      "lastDate": "2026-12-09"
     },
     "GF=F": {
       "description": "Feeder Cattle (CME) \u2014 hay demand indicator",
-      "price": 324.975,
-      "dayChg": -0.51,
-      "weekChg": -2.67,
+      "price": 322.375,
+      "dayChg": -0.75,
+      "weekChg": -0.93,
       "high52w": 375.875,
       "low52w": 318.975,
-      "pctOf52wH": 86.5,
-      "lastDate": "2026-12-08"
+      "pctOf52wH": 85.8,
+      "lastDate": "2026-12-09"
     },
     "ZC=F": {
       "description": "Corn (CBOT) \u2014 competing feed, hay demand substitute",
-      "price": 453.5,
-      "dayChg": 2.31,
-      "weekChg": 1.68,
+      "price": 455.5,
+      "dayChg": 4.23,
+      "weekChg": 1.45,
       "high52w": 543.0,
       "low52w": 402.0,
-      "pctOf52wH": 83.5,
-      "lastDate": "2026-12-08"
+      "pctOf52wH": 83.9,
+      "lastDate": "2026-12-09"
     },
     "ZS=F": {
       "description": "Soybeans (CBOT) \u2014 protein feed competitor to alfalfa",
-      "price": 1264.5,
-      "dayChg": 0.78,
-      "weekChg": -0.51,
+      "price": 1271.0,
+      "dayChg": 0.51,
+      "weekChg": -0.18,
       "high52w": 1328.0,
       "low52w": 1023.25,
-      "pctOf52wH": 95.2,
-      "lastDate": "2026-12-08"
+      "pctOf52wH": 95.7,
+      "lastDate": "2026-12-09"
     },
     "DBA": {
       "description": "Invesco DB Agriculture ETF \u2014 broad ag exposure",
-      "price": 26.335,
-      "dayChg": -0.36,
-      "weekChg": -1.37,
+      "price": 26.32,
+      "dayChg": 0.0,
+      "weekChg": -1.16,
       "high52w": 29.49,
       "low52w": 25.2397,
       "pctOf52wH": 89.3,
-      "lastDate": "2026-12-08"
+      "lastDate": "2026-12-09"
     },
     "MOO": {
       "description": "VanEck Agribusiness ETF \u2014 ag sector proxy",
-      "price": 80.15,
-      "dayChg": -1.0,
-      "weekChg": -0.39,
+      "price": 80.57,
+      "dayChg": 0.6,
+      "weekChg": -0.46,
       "high52w": 88.85,
-      "low52w": 70.6675,
-      "pctOf52wH": 90.2,
-      "lastDate": "2026-12-08"
+      "low52w": 71.5847,
+      "pctOf52wH": 90.7,
+      "lastDate": "2026-12-09"
     },
     "CORN": {
       "description": "Teucrium Corn Fund \u2014 feed grain competitor",
-      "price": 17.16,
-      "dayChg": -0.92,
-      "weekChg": -1.44,
+      "price": 17.21,
+      "dayChg": 0.29,
+      "weekChg": -2.22,
       "high52w": 20.29,
       "low52w": 16.47,
-      "pctOf52wH": 84.6,
-      "lastDate": "2026-12-08"
+      "pctOf52wH": 84.8,
+      "lastDate": "2026-12-09"
     }
   },
-  "news_articles": [],
+  "news_articles": [
+    {
+      "category": "hay_market",
+      "source": "Google News: Alfalfa Hay Market",
+      "title": "Area USDA hay prices - High Plains Journal",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xY2lxcUhHZVdGM2Qya18ya1hlMmN0VnJhbkttSkhXaTBFc2szWWNuRlNQRUVQenZVOXR1bl9lX3dnU0l2OUJDaUk5ZjBINDBCcFJDSGxXTldnNzNf?oc=5",
+      "summary": "Area USDA hay prices &nbsp;&nbsp; High Plains Journal",
+      "published": "2026-12-08T19:55:55+00:00"
+    }
+  ],
   "sources": {
     "usda_ams": "https://www.ams.usda.gov/market-news/hay",
     "usda_reports": {
