@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T00:29:12.501723+00:00",
+  "fetchedAt": "2026-12-12T01:56:08.705730+00:00",
   "date": "2026-12-12",
   "usda_benchmarks": {
     "Alfalfa": {
@@ -388,33 +388,33 @@
     },
     "DBA": {
       "description": "Invesco DB Agriculture ETF \u2014 broad ag exposure",
-      "price": 26.06,
-      "dayChg": -0.84,
-      "weekChg": -1.59,
+      "price": 26.28,
+      "dayChg": -0.15,
+      "weekChg": -1.2,
       "high52w": 29.49,
       "low52w": 25.2397,
-      "pctOf52wH": 88.4,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 89.1,
+      "lastDate": "2026-12-10"
     },
     "MOO": {
       "description": "VanEck Agribusiness ETF \u2014 ag sector proxy",
-      "price": 78.1,
-      "dayChg": -1.09,
-      "weekChg": -3.92,
+      "price": 78.96,
+      "dayChg": -2.0,
+      "weekChg": -2.7,
       "high52w": 88.85,
       "low52w": 72.1019,
-      "pctOf52wH": 87.9,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 88.9,
+      "lastDate": "2026-12-10"
     },
     "CORN": {
       "description": "Teucrium Corn Fund \u2014 feed grain competitor",
-      "price": 16.87,
-      "dayChg": -0.24,
-      "weekChg": -2.88,
+      "price": 16.91,
+      "dayChg": -1.74,
+      "weekChg": -3.65,
       "high52w": 20.29,
       "low52w": 16.47,
-      "pctOf52wH": 83.1,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 83.3,
+      "lastDate": "2026-12-10"
     }
   },
   "news_articles": [
@@ -433,14 +433,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ29MQ1Bhc0haTDJZY0xzSDV2NXVUaGp4RzRLVFgzd3RESzRmaWNTUDJoaEZSRlJOcXJhNnlRZzU1UWpQRTg5RFJEWHFWS1pVVEQ3RnRFSlVxa3FieHF2R1ZlLWhrNmJ5cTl3a0Z1djhhREUxdURrd2ZVVkdwSThLSWVGc2RCLWNzVTlyOWhQRzJWMnhVQU9hdGM5eHpqd3Ux?oc=5",
       "summary": "USDA Hay Auction Prices: Arthur, Pipestone, Shipshewana Report - News and Statistics &nbsp;&nbsp; IndexBox",
       "published": "2026-12-10T04:40:33+00:00"
-    },
-    {
-      "category": "hay_export",
-      "source": "Google News: Hay Export",
-      "title": "Dried Alfalfa Leaves Suppliers, Trade & Prices \u2014 Market Overview 2026 - Tridge",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40VVZ4N1VsdU5nR2xoNkVsZHlFN2FUbUdRa09mNGtMbHJZZzl4SExnakZOWjdiTHRDeGh5OFhwZF81aFlEbjlqWk5JZ21zYU9McHVxSVgxVXo1VVBOSVFPVExFWjZHOC1kS3Aw?oc=5",
-      "summary": "Dried Alfalfa Leaves Suppliers, Trade & Prices \u2014 Market Overview 2026 &nbsp;&nbsp; Tridge",
-      "published": "2026-12-05T08:00:00+00:00"
     }
   ],
   "sources": {
