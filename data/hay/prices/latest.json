@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "2026-12-13T23:07:43.061324+00:00",
-  "date": "2026-12-13",
+  "fetchedAt": "2026-12-15T03:37:11.660481+00:00",
+  "date": "2026-12-15",
   "usda_benchmarks": {
     "Alfalfa": {
       "Supreme": {
@@ -348,73 +348,63 @@
   "proxy_tickers": {
     "LE=F": {
       "description": "Live Cattle (CME) \u2014 primary hay demand driver",
-      "price": 219.375,
-      "dayChg": 0.63,
-      "weekChg": 0.38,
+      "price": 220.35,
+      "dayChg": 1.88,
+      "weekChg": 0.54,
       "high52w": 258.475,
       "low52w": 210.175,
-      "pctOf52wH": 84.9,
-      "lastDate": "2026-12-11"
-    },
-    "GF=F": {
-      "description": "Feeder Cattle (CME) \u2014 hay demand indicator",
-      "price": 320.975,
-      "dayChg": -1.34,
-      "weekChg": -0.9,
-      "high52w": 375.875,
-      "low52w": 318.975,
-      "pctOf52wH": 85.4,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 85.3,
+      "lastDate": "2026-12-14"
     },
     "ZC=F": {
       "description": "Corn (CBOT) \u2014 competing feed, hay demand substitute",
-      "price": 444.0,
-      "dayChg": 2.84,
-      "weekChg": -0.11,
+      "price": 444.75,
+      "dayChg": 4.1,
+      "weekChg": 0.34,
       "high52w": 543.0,
       "low52w": 402.0,
-      "pctOf52wH": 81.8,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 81.9,
+      "lastDate": "2026-12-14"
     },
     "ZS=F": {
       "description": "Soybeans (CBOT) \u2014 protein feed competitor to alfalfa",
-      "price": 1264.25,
-      "dayChg": -0.61,
-      "weekChg": 0.5,
+      "price": 1247.75,
+      "dayChg": -1.31,
+      "weekChg": -0.56,
       "high52w": 1328.0,
       "low52w": 1023.25,
-      "pctOf52wH": 95.2,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 94.0,
+      "lastDate": "2026-12-14"
     },
     "DBA": {
       "description": "Invesco DB Agriculture ETF \u2014 broad ag exposure",
-      "price": 26.06,
-      "dayChg": -0.84,
-      "weekChg": -1.59,
+      "price": 26.08,
+      "dayChg": 0.08,
+      "weekChg": -1.32,
       "high52w": 29.49,
       "low52w": 25.2397,
       "pctOf52wH": 88.4,
-      "lastDate": "2026-12-11"
+      "lastDate": "2026-12-14"
     },
     "MOO": {
       "description": "VanEck Agribusiness ETF \u2014 ag sector proxy",
       "price": 78.1,
-      "dayChg": -1.09,
-      "weekChg": -3.92,
+      "dayChg": 0.0,
+      "weekChg": -3.53,
       "high52w": 88.85,
       "low52w": 72.1019,
       "pctOf52wH": 87.9,
-      "lastDate": "2026-12-11"
+      "lastDate": "2026-12-14"
     },
     "CORN": {
       "description": "Teucrium Corn Fund \u2014 feed grain competitor",
-      "price": 16.87,
-      "dayChg": -0.24,
-      "weekChg": -2.88,
+      "price": 16.85,
+      "dayChg": -0.12,
+      "weekChg": -2.71,
       "high52w": 20.29,
       "low52w": 16.47,
-      "pctOf52wH": 83.1,
-      "lastDate": "2026-12-11"
+      "pctOf52wH": 83.0,
+      "lastDate": "2026-12-14"
     }
   },
   "news_articles": [
@@ -429,10 +419,26 @@
     {
       "category": "hay_market",
       "source": "Google News: Alfalfa Hay Market",
+      "title": "USDA Hay Auctions Show Mixed Regional Signals - IndexBox",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRThHSlpjbEFjS1dWUk5UWENtRXQ2bzNfYmpPN2RZeUNGYkJKY0VSNmRmQzQ4VXBzYmhHZzVaZDEwUEJzRmRlbmZnSXgxakJwWlJYbWQxYWYtY3J2S0lIbDJYbWxhUklhQVFJRHhWS0M0cHdfUVdROXZ3YmRySnJ6Ug?oc=5",
+      "summary": "USDA Hay Auctions Show Mixed Regional Signals &nbsp;&nbsp; IndexBox",
+      "published": "2026-12-14T20:13:13+00:00"
+    },
+    {
+      "category": "hay_market",
+      "source": "Google News: Alfalfa Hay Market",
       "title": "USDA Hay Auction Prices: Arthur, Pipestone, Shipshewana Report - News and Statistics - IndexBox",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ29MQ1Bhc0haTDJZY0xzSDV2NXVUaGp4RzRLVFgzd3RESzRmaWNTUDJoaEZSRlJOcXJhNnlRZzU1UWpQRTg5RFJEWHFWS1pVVEQ3RnRFSlVxa3FieHF2R1ZlLWhrNmJ5cTl3a0Z1djhhREUxdURrd2ZVVkdwSThLSWVGc2RCLWNzVTlyOWhQRzJWMnhVQU9hdGM5eHpqd3Ux?oc=5",
       "summary": "USDA Hay Auction Prices: Arthur, Pipestone, Shipshewana Report - News and Statistics &nbsp;&nbsp; IndexBox",
       "published": "2026-12-10T04:40:33+00:00"
+    },
+    {
+      "category": "hay_export",
+      "source": "Google News: Hay Export",
+      "title": "Dried Alfalfa Leaves Suppliers, Trade & Prices \u2014 Market Overview 2026 - Tridge",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40VVZ4N1VsdU5nR2xoNkVsZHlFN2FUbUdRa09mNGtMbHJZZzl4SExnakZOWjdiTHRDeGh5OFhwZF81aFlEbjlqWk5JZ21zYU9McHVxSVgxVXo1VVBOSVFPVExFWjZHOC1kS3Aw?oc=5",
+      "summary": "Dried Alfalfa Leaves Suppliers, Trade & Prices \u2014 Market Overview 2026 &nbsp;&nbsp; Tridge",
+      "published": "2026-12-11T08:00:00+00:00"
     }
   ],
   "sources": {
