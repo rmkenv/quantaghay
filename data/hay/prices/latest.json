@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T03:21:26.886377+00:00",
+  "fetchedAt": "2026-12-16T18:23:43.922443+00:00",
   "date": "2026-12-16",
   "usda_benchmarks": {
     "Alfalfa": {
@@ -348,73 +348,73 @@
   "proxy_tickers": {
     "LE=F": {
       "description": "Live Cattle (CME) \u2014 primary hay demand driver",
-      "price": 219.975,
-      "dayChg": 1.37,
-      "weekChg": 1.22,
+      "price": 218.875,
+      "dayChg": 1.02,
+      "weekChg": 0.78,
       "high52w": 258.475,
       "low52w": 210.175,
-      "pctOf52wH": 85.1,
-      "lastDate": "2026-12-15"
+      "pctOf52wH": 84.7,
+      "lastDate": "2026-12-16"
     },
     "GF=F": {
       "description": "Feeder Cattle (CME) \u2014 hay demand indicator",
-      "price": 319.475,
-      "dayChg": -0.69,
-      "weekChg": -1.65,
+      "price": 316.525,
+      "dayChg": -1.08,
+      "weekChg": -1.94,
       "high52w": 375.875,
-      "low52w": 318.975,
-      "pctOf52wH": 85.0,
-      "lastDate": "2026-12-15"
+      "low52w": 316.525,
+      "pctOf52wH": 84.2,
+      "lastDate": "2026-12-16"
     },
     "ZC=F": {
       "description": "Corn (CBOT) \u2014 competing feed, hay demand substitute",
-      "price": 442.25,
-      "dayChg": 4.0,
-      "weekChg": 1.2,
+      "price": 438.25,
+      "dayChg": -1.24,
+      "weekChg": -0.23,
       "high52w": 543.0,
       "low52w": 402.0,
-      "pctOf52wH": 81.4,
-      "lastDate": "2026-12-15"
+      "pctOf52wH": 80.7,
+      "lastDate": "2026-12-16"
     },
     "ZS=F": {
       "description": "Soybeans (CBOT) \u2014 protein feed competitor to alfalfa",
-      "price": 1245.75,
-      "dayChg": -0.66,
-      "weekChg": -1.48,
+      "price": 1232.25,
+      "dayChg": -0.67,
+      "weekChg": -2.93,
       "high52w": 1328.0,
       "low52w": 1023.25,
-      "pctOf52wH": 93.8,
-      "lastDate": "2026-12-15"
+      "pctOf52wH": 92.8,
+      "lastDate": "2026-12-16"
     },
     "DBA": {
       "description": "Invesco DB Agriculture ETF \u2014 broad ag exposure",
-      "price": 26.08,
-      "dayChg": 0.08,
-      "weekChg": -1.32,
+      "price": 25.805,
+      "dayChg": -0.6,
+      "weekChg": -1.96,
       "high52w": 29.49,
       "low52w": 25.2397,
-      "pctOf52wH": 88.4,
-      "lastDate": "2026-12-14"
+      "pctOf52wH": 87.5,
+      "lastDate": "2026-12-16"
     },
     "MOO": {
       "description": "VanEck Agribusiness ETF \u2014 ag sector proxy",
-      "price": 78.1,
-      "dayChg": 0.0,
-      "weekChg": -3.53,
+      "price": 76.855,
+      "dayChg": -0.73,
+      "weekChg": -4.61,
       "high52w": 88.85,
       "low52w": 72.1019,
-      "pctOf52wH": 87.9,
-      "lastDate": "2026-12-14"
+      "pctOf52wH": 86.5,
+      "lastDate": "2026-12-16"
     },
     "CORN": {
       "description": "Teucrium Corn Fund \u2014 feed grain competitor",
-      "price": 16.85,
-      "dayChg": -0.12,
-      "weekChg": -2.71,
+      "price": 16.645,
+      "dayChg": -0.86,
+      "weekChg": -3.28,
       "high52w": 20.29,
       "low52w": 16.47,
-      "pctOf52wH": 83.0,
-      "lastDate": "2026-12-14"
+      "pctOf52wH": 82.0,
+      "lastDate": "2026-12-16"
     }
   },
   "news_articles": [
@@ -441,14 +441,6 @@
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ29MQ1Bhc0haTDJZY0xzSDV2NXVUaGp4RzRLVFgzd3RESzRmaWNTUDJoaEZSRlJOcXJhNnlRZzU1UWpQRTg5RFJEWHFWS1pVVEQ3RnRFSlVxa3FieHF2R1ZlLWhrNmJ5cTl3a0Z1djhhREUxdURrd2ZVVkdwSThLSWVGc2RCLWNzVTlyOWhQRzJWMnhVQU9hdGM5eHpqd3Ux?oc=5",
       "summary": "USDA Hay Auction Prices: Arthur, Pipestone, Shipshewana Report - News and Statistics &nbsp;&nbsp; IndexBox",
       "published": "2026-12-10T04:40:33+00:00"
-    },
-    {
-      "category": "hay_export",
-      "source": "Google News: Hay Export",
-      "title": "Dried Alfalfa Leaves Suppliers, Trade & Prices \u2014 Market Overview 2026 - Tridge",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40VVZ4N1VsdU5nR2xoNkVsZHlFN2FUbUdRa09mNGtMbHJZZzl4SExnakZOWjdiTHRDeGh5OFhwZF81aFlEbjlqWk5JZ21zYU9McHVxSVgxVXo1VVBOSVFPVExFWjZHOC1kS3Aw?oc=5",
-      "summary": "Dried Alfalfa Leaves Suppliers, Trade & Prices \u2014 Market Overview 2026 &nbsp;&nbsp; Tridge",
-      "published": "2026-12-11T08:00:00+00:00"
     }
   ],
   "sources": {
