@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T14:04:28.762970+00:00",
+  "fetchedAt": "2026-12-18T15:32:01.156852+00:00",
   "date": "2026-12-18",
   "usda_benchmarks": {
     "Alfalfa": {
@@ -348,73 +348,73 @@
   "proxy_tickers": {
     "LE=F": {
       "description": "Live Cattle (CME) \u2014 primary hay demand driver",
-      "price": 215.95,
-      "dayChg": 0.31,
-      "weekChg": -0.94,
+      "price": 218.475,
+      "dayChg": 1.17,
+      "weekChg": 1.02,
       "high52w": 258.475,
       "low52w": 210.175,
-      "pctOf52wH": 83.5,
-      "lastDate": "2026-12-17"
+      "pctOf52wH": 84.5,
+      "lastDate": "2026-12-18"
     },
     "GF=F": {
       "description": "Feeder Cattle (CME) \u2014 hay demand indicator",
-      "price": 317.275,
-      "dayChg": 0.42,
-      "weekChg": -2.47,
+      "price": 316.275,
+      "dayChg": -0.32,
+      "weekChg": -1.46,
       "high52w": 375.875,
       "low52w": 315.95,
-      "pctOf52wH": 84.4,
-      "lastDate": "2026-12-17"
+      "pctOf52wH": 84.1,
+      "lastDate": "2026-12-18"
     },
     "ZC=F": {
       "description": "Corn (CBOT) \u2014 competing feed, hay demand substitute",
-      "price": 442.5,
-      "dayChg": 0.23,
-      "weekChg": 3.57,
+      "price": 440.75,
+      "dayChg": -0.17,
+      "weekChg": 3.16,
       "high52w": 543.0,
       "low52w": 402.0,
-      "pctOf52wH": 81.5,
+      "pctOf52wH": 81.2,
       "lastDate": "2026-12-18"
     },
     "ZS=F": {
       "description": "Soybeans (CBOT) \u2014 protein feed competitor to alfalfa",
-      "price": 1266.5,
-      "dayChg": 0.56,
-      "weekChg": 0.18,
+      "price": 1264.25,
+      "dayChg": 0.38,
+      "weekChg": 0.0,
       "high52w": 1328.0,
       "low52w": 1023.25,
-      "pctOf52wH": 95.4,
+      "pctOf52wH": 95.2,
       "lastDate": "2026-12-18"
     },
     "DBA": {
       "description": "Invesco DB Agriculture ETF \u2014 broad ag exposure",
-      "price": 26.05,
-      "dayChg": 1.05,
-      "weekChg": -0.88,
+      "price": 26.23,
+      "dayChg": 0.69,
+      "weekChg": 0.65,
       "high52w": 29.49,
       "low52w": 25.2397,
-      "pctOf52wH": 88.3,
-      "lastDate": "2026-12-17"
+      "pctOf52wH": 88.9,
+      "lastDate": "2026-12-18"
     },
     "MOO": {
       "description": "VanEck Agribusiness ETF \u2014 ag sector proxy",
-      "price": 77.43,
-      "dayChg": 1.02,
-      "weekChg": -1.94,
+      "price": 77.87,
+      "dayChg": 0.57,
+      "weekChg": -0.29,
       "high52w": 88.85,
       "low52w": 72.1019,
-      "pctOf52wH": 87.1,
-      "lastDate": "2026-12-17"
+      "pctOf52wH": 87.6,
+      "lastDate": "2026-12-18"
     },
     "CORN": {
       "description": "Teucrium Corn Fund \u2014 feed grain competitor",
-      "price": 16.72,
-      "dayChg": 0.78,
-      "weekChg": -1.12,
+      "price": 16.75,
+      "dayChg": 0.18,
+      "weekChg": -0.71,
       "high52w": 20.29,
       "low52w": 16.47,
-      "pctOf52wH": 82.4,
-      "lastDate": "2026-12-17"
+      "pctOf52wH": 82.6,
+      "lastDate": "2026-12-18"
     }
   },
   "news_articles": [
